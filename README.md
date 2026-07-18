@@ -4,7 +4,6 @@
 
 This project explores plant biodiversity patterns across Nigeria using occurrence records obtained from the Global Biodiversity Information Facility (GBIF). The analysis combines data cleaning, exploratory data analysis, and geospatial techniques to examine temporal, taxonomic, and spatial patterns of plant occurrences across the country.
 
-The project demonstrates practical skills in Python for biodiversity data analysis, including data wrangling, visualization, and spatial analysis.
 
 ---
 
@@ -41,7 +40,7 @@ Administrative boundary data were obtained from the GRID3 Nigeria boundary datas
 - NumPy
 - Matplotlib
 - GeoPandas
-- SciPy
+- re
 
 ---
 
@@ -73,15 +72,6 @@ plant-biodiversity-patterns-nigeria/
 
 ---
 
-## Key Findings
-
-- The dataset contains over **96,000** plant occurrence records.
-- Nearly **6,000** plant species were represented.
-- Occurrence records have increased considerably in recent decades.
-- Poaceae and Fabaceae were among the most frequently recorded plant families.
-- Plant records were unevenly distributed across Nigeria, reflecting both biodiversity patterns and differences in sampling effort.
-
----
 
 ## Limitations
 
@@ -102,5 +92,3 @@ plant-biodiversity-patterns-nigeria/
 
 **Alhassan Habibu Musa**
 
-B.Sc. Forestry and Wildlife Management  
-Bayero University Kano, Nigeria
